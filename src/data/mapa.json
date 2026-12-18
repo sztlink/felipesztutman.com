@@ -29,6 +29,18 @@
         "linhagem": [-200, -220]
       }
     },
+    "luzcidade-maria-antonia": {
+      "r": 16, "color": "#00ccff",
+      "venue": "Maria Antônia",
+      "material": ["luz"],
+      "tags": ["cabo eletroluminescente", "luz", "linha", "leque", "tijolo", "fau-usp", "maria antônia", "tcc", "retorno", "site-specific"],
+      "links": ["cachoeira", "canvas13", "mantiqueira"],
+      "lens": {
+        "conceito": [-150, -150],
+        "temporal": [420, 60],
+        "linhagem": [-40, -160]
+      }
+    },
     "cachoeira": {
       "r": 22, "color": "#00ccff",
       "venue": "Anhangabaú",

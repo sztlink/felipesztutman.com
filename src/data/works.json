@@ -2,10 +2,10 @@
   "meta": {
     "generatedAt": "2026-10-09",
     "counts": {
-      "total": 19,
-      "realizada": 17,
+      "total": 21,
+      "realizada": 18,
       "emCurso": 0,
-      "emExposicao": 1,
+      "emExposicao": 2,
       "aConfirmar": 1
     },
     "statusLegend": {
@@ -1966,6 +1966,102 @@
         "Confirmar documentação visual, créditos fotográficos e legendas antes de criar galeria.",
         "Expandir ficha técnica com sensores, LED volumétrico, projeção, som, cristal e equipe técnica quando o dado estiver consolidado.",
         "Confirmar os parâmetros técnicos da memória coletiva e das marcas permanentes descritas para a segunda sala e a Câmara do Cristal."
+      ],
+      "authorshipMode": "AUTORAL_FELIPE"
+    },
+    {
+      "numero": "021",
+      "slug": "luzcidade-maria-antonia",
+      "titulo": "LUZCIDADE · Maria Antônia",
+      "ano": 2026,
+      "status": "EM_EXPOSICAO",
+      "local": "Centro Universitário Maria Antônia (USP)",
+      "cidades": [
+        "São Paulo"
+      ],
+      "cidadesSigla": [
+        "SP"
+      ],
+      "tecnicaMedium": [
+        "cabo eletroluminescente",
+        "luz"
+      ],
+      "contexto": "série LUZCIDADE / site-specific / fauforma:designers 20 anos",
+      "tipo": "INSTALACAO",
+      "serie": "LUZCIDADE",
+      "corPulso": "#00ccff",
+      "description": "Instalação site-specific de cabo eletroluminescente no hall do Maria Antônia, na exposição fauforma:designers 20 anos, que retoma a série LUZCIDADE treze anos depois do TCC",
+      "sourceFiles": {
+        "page": "src/pages/obras/luzcidade-maria-antonia.md",
+        "galleryKey": "luzcidade-maria-antonia",
+        "mapNodeKey": "luzcidade-maria-antonia"
+      },
+      "assets": {
+        "galleryAvailable": true,
+        "galleryCount": 4
+      },
+      "mapa": {
+        "materiais": [
+          "luz"
+        ],
+        "tags": [
+          "cabo eletroluminescente",
+          "luz",
+          "linha",
+          "leque",
+          "tijolo",
+          "fau-usp",
+          "maria antônia",
+          "tcc",
+          "retorno",
+          "site-specific"
+        ],
+        "venueCurto": "Maria Antônia",
+        "lens": {
+          "conceito": [
+            -150,
+            -150
+          ],
+          "temporal": [
+            420,
+            60
+          ],
+          "linhagem": [
+            -40,
+            -160
+          ]
+        },
+        "linksDeclarados": [
+          "cachoeira",
+          "canvas13",
+          "mantiqueira"
+        ]
+      },
+      "content": {
+        "hasNarrativa": true,
+        "narrativaPath": "src/pages/obras/luzcidade-maria-antonia.md"
+      },
+      "fichaTecnica": {
+        "local": "Centro Universitário Maria Antônia (USP), São Paulo",
+        "exposicao": "fauforma:designers 20 anos, curso de Design da FAU-USP",
+        "concepcao": [
+          "Felipe Sztutman"
+        ],
+        "montagem": [
+          "Ihon Yadoya",
+          "Gian Spina",
+          "Alfonso"
+        ],
+        "fotografia": [
+          "Felipe Sztutman"
+        ],
+        "duracao": "abertura em 10/12/2026"
+      },
+      "todo": [
+        "Título definitivo da instalação",
+        "Curadoria da exposição e data de encerramento",
+        "Sobrenome do Alfonso",
+        "Registro fotográfico profissional para substituir as fotos da abertura"
       ],
       "authorshipMode": "AUTORAL_FELIPE"
     }
