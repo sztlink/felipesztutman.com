@@ -1750,23 +1750,25 @@
       "ano": 2026,
       "status": "EM_EXPOSICAO",
       "exposicao": {
-        "inicio": "2026-10-15",
-        "fim": "2026-11-16",
+        "inicio": "2026-12-03",
+        "fim": "2027-03-07",
         "periodo": {
-          "pt": "15 de outubro a 16 de novembro de 2026",
-          "en": "15 October to 16 November 2026"
+          "pt": "3 de dezembro de 2026 a 7 de março de 2027",
+          "en": "3 December 2026 to 7 March 2027"
         },
-        "local": "Casa Firjan",
-        "cidade": "Rio de Janeiro",
+        "local": "Itaú Cultural",
+        "cidade": "São Paulo",
         "pais": "BR",
-        "contexto": "Festival Futuros Possíveis"
+        "contexto": "Entrecódigos"
       },
-      "local": "Casa Firjan, Rio de Janeiro",
+      "local": "Itaú Cultural, São Paulo",
       "cidades": [
-        "Rio de Janeiro"
+        "Rio de Janeiro",
+        "São Paulo"
       ],
       "cidadesSigla": [
-        "RJ"
+        "RJ",
+        "SP"
       ],
       "tecnicaMedium": [
         "máquina de escrita com agente de IA",
@@ -1806,7 +1808,7 @@
           "duração",
           "coautoria"
         ],
-        "venueCurto": "Casa Firjan",
+        "venueCurto": "Itaú Cultural",
         "lens": {
           "conceito": [
             420,
@@ -1833,7 +1835,7 @@
       },
       "fichaTecnica": {
         "estrutura": "agente de escrita acoplado a impressora matricial e a projeção de cenas geradas a partir de cada capítulo, com arquivo público em heretica.xyz",
-        "local": "Casa Firjan, Rio de Janeiro",
+        "local": "Itaú Cultural, São Paulo (estreia na Casa Firjan, Rio de Janeiro)",
         "curadoria": [],
         "acervo": null,
         "arquitetura": null,
@@ -1844,10 +1846,11 @@
           "Giselle Beiguelman",
           "Felipe Sztutman"
         ],
-        "duracao": "15/10 a 16/11/2026",
+        "duracao": "15/10 a 16/11/2026 (Casa Firjan) e 3/12/2026 a 7/3/2027 (Itaú Cultural)",
         "realizacao": [
           "Festival Futuros Possíveis",
-          "Casa Firjan"
+          "Casa Firjan",
+          "Itaú Cultural"
         ]
       },
       "todo": [
@@ -1855,7 +1858,7 @@
         "créditos expandidos de produção e técnica",
         "revisão do texto com Giselle Beiguelman",
         "registro fotografico real, imagem de conceito nao entra (decisao Felipe 22/08)",
-        "virar status REALIZADA depois de 16/11/2026"
+        "virar status REALIZADA depois de 7/3/2027"
       ],
       "authorshipMode": "COAUTORAL_FELIPE"
     },
