@@ -7,7 +7,7 @@ description: "Exposição sobre cinquenta anos de cultura jogável, Farol Santan
 lead: "Quatro experiências em que o corpo substitui o controle e transforma cultura jogável em comportamento no espaço. Aberta em 18 de junho de 2026."
 archiveNote: "Player 1 abriu em 18 de junho de 2026 no Farol Santander São Paulo. A camada autobiográfica permanece como origem do gesto. A data de encerramento será consolidada ao longo da temporada."
 mechanism:
-  - { label: "Estrutura proposta", value: "Quatro instalações interativas, STRIKE, DRIFT, TRACE e RUSH, articuladas a um acervo histórico de videogames" }
+  - { label: "Estrutura", value: "Quatro instalações interativas, STRIKE, DRIFT, TRACE e RUSH, articuladas a um acervo histórico de videogames" }
   - { label: "Corpo", value: "Sem joystick ou botão: gestos, deslocamentos, dedo e mãos operam os comportamentos jogáveis" }
   - { label: "Arquivo", value: "A coleção de Alex Mamed, organizada curatorialmente por Antonio Curti, funciona como chão histórico da mostra" }
   - { label: "Comportamentos", value: "STRIKE traduz gestos em ataques de energia, DRIFT em esquiva, TRACE em exploração de acervo e RUSH em execução sob cronômetro em quatro CRTs" }

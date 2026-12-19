@@ -8,7 +8,7 @@ description: "Exhibition on fifty years of playable culture, Farol Santander Sã
 lead: "Four experiences in which the body replaces the controller and turns playable culture into behavior in space. Opened on 18 June 2026."
 archiveNote: "Player 1 opened on 18 June 2026 at Farol Santander São Paulo. The autobiographical layer remains as the origin of the gesture. The closing date will be consolidated as the season runs."
 mechanism:
-  - { label: "Proposed structure", value: "Four interactive installations, STRIKE, DRIFT, TRACE, and RUSH, articulated with a historical video game collection" }
+  - { label: "Structure", value: "Four interactive installations, STRIKE, DRIFT, TRACE, and RUSH, articulated with a historical video game collection" }
   - { label: "Body", value: "No joystick or button: gestures, displacement, finger, and hands operate the playable behaviors" }
   - { label: "Archive", value: "Alex Mamed's collection, curatorially organized by Antonio Curti, functions as the exhibition's historical ground" }
   - { label: "Behaviors", value: "STRIKE translates gestures into energy attacks, DRIFT into dodging, TRACE into collection exploration, and RUSH into timed execution on four CRTs" }
