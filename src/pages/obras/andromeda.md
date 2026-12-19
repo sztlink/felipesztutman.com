@@ -5,7 +5,7 @@ year: "2025"
 location: "Farol Santander São Paulo"
 description: "Experiência imersiva de 17 minutos sobre fenômenos cósmicos: ambiente modulado por presença e jornada por nebulosas, supernovas e galáxias."
 lead: "Exposição imersiva concebida como percurso espacial: um primeiro ambiente responsivo à presença do público e uma jornada audiovisual de 17 minutos que reorganiza a arquitetura do Farol Santander por luz, projeção e som."
-archiveNote: "Andrômeda deve ser lida no arquivo como obra de circulação institucional da série Os Elementos: menos como página imersiva genérica, mais como direção espacial construída para ser habitada pelo público dentro do Farol Santander."
+archiveNote: "Andrômeda é obra de circulação institucional da série Os Elementos: direção espacial construída para ser habitada pelo público dentro do Farol Santander."
 circulation:
   - { label: "Local", value: "Farol Santander São Paulo, 2025" }
   - { label: "Duração", value: "Jornada audiovisual de 17 minutos" }

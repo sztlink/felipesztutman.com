@@ -5,7 +5,7 @@ year: "2025-2026"
 location: "Centro Cultural FIESP, São Paulo"
 description: "Instalação-sistema em três ambientes que traduz as teorias de Miguel Nicolelis sobre consciência coletiva em espelhos, rastreamento e biometria."
 lead: "Instalação-sistema em três ambientes: o visitante atravessa espelhos, câmeras e sensores cardíacos para perceber, no próprio corpo, padrões de rede e sincronização coletiva."
-archiveNote: "No arquivo, O Que Nos Une deve ser lida menos como exposição imersiva genérica e mais como mecanismo perceptivo: espelhos, rastreamento de posição e sensores biométricos fazem a ideia de consciência coletiva depender da presença e da sincronização dos visitantes."
+archiveNote: "O Que Nos Une é um mecanismo perceptivo: espelhos, rastreamento de posição e sensores biométricos fazem a ideia de consciência coletiva depender da presença e da sincronização dos visitantes."
 mechanism:
   - { label: "Estrutura", value: "Três ambientes interligados: câmara de espelhos e LEDs, piso interativo e câmara de sincronização biométrica" }
   - { label: "Corpo", value: "Visitantes entram como presença física mensurável: posição no piso e batimento cardíaco na câmara final" }
@@ -39,10 +39,10 @@ press:
   - { source: "Instagram Centro Cultural Fiesp", url: "https://www.instagram.com/reel/DTf1_SKjB4m/", title: "Vídeo da exposição" }
 ---
 
-Em 2025, o neurocientista Miguel Nicolelis me convidou para traduzir suas teorias sobre consciência coletiva em experiência espacial. O ponto não era ilustrar neurociência, mas construir um sistema em que o visitante entrasse fisicamente na hipótese: indivíduos separados produzindo padrões coletivos.
+Em 2025, o neurocientista Miguel Nicolelis me convidou para traduzir suas teorias sobre consciência coletiva em experiência espacial. O ponto era construir um sistema em que o visitante entrasse fisicamente na hipótese: indivíduos separados produzindo padrões coletivos.
 
-A obra se organiza em três ambientes interligados. Primeiro, uma câmara de espelhos e LEDs, estrutura prismática desenhada por Tiago Guimarães que evoca o interior de um cérebro. Depois, um piso interativo onde câmeras detectam a posição dos visitantes, algoritmos geram padrões em tempo real, projeções panorâmicas respondem ao movimento do grupo. Esse sistema foi desenvolvido por Matheus Leston em Max/MSP. Não é vídeo pré-gravado: é imagem gerada ao vivo a partir da presença.
+A obra se organiza em três ambientes interligados. Primeiro, uma câmara de espelhos e LEDs, estrutura prismática desenhada por Tiago Guimarães que evoca o interior de um cérebro. Depois, um piso interativo onde câmeras detectam a posição dos visitantes, algoritmos geram padrões em tempo real, projeções panorâmicas respondem ao movimento do grupo. Esse sistema foi desenvolvido por Matheus Leston em Max/MSP. A imagem é gerada ao vivo a partir da presença.
 
-A terceira etapa torna o mecanismo mais literal. Sensores customizados capturam batimentos cardíacos e traduzem esses sinais em luz e som. Quando os ritmos dos visitantes se aproximam, a sala responde. A sincronização deixa de ser metáfora social e vira dado perceptível pelo corpo.
+A terceira etapa torna o mecanismo mais literal. Sensores customizados capturam batimentos cardíacos e traduzem esses sinais em luz e som. Quando os ritmos dos visitantes se aproximam, a sala responde. A sincronização vira dado perceptível pelo corpo.
 
 Ficou em cartaz no Centro Cultural FIESP em São Paulo, de outubro de 2025 a fevereiro de 2026. A exposição vai itinerar, MIS Ceará já está confirmado. Cada nova montagem exige adaptação: a sala interativa precisa de teto alto para as câmeras suspensas, a câmara de espelhos é reconstruída para o espaço, os sensores biométricos viajam conosco porque não existem equivalentes. O AYA Studio executou, Miguel assinou a curadoria científica e Antonio Curti a curadoria artística.
