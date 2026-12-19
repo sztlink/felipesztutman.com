@@ -72,7 +72,7 @@ Nenhum deles construiu um sistema e o habitou como prática artística contínua
 
 Estou preparando um projeto de mestrado na FAU-USP sobre o implante cognitivo como prática artística. A investigação parte de uma pergunta: **como um artista que constrói ambientes imersivos pode usar IA generativa não como ferramenta de produção, mas como extensão do próprio processo de concepção, e o que isso revela sobre autoria, materialização e os limites entre operador humano e aparato técnico?**
 
-A orientação potencial é de Giselle Beiguelman, que já participou da banca do meu TCC em 2013 na mesma FAU-USP. Circularidade de treze anos.
+A orientação potencial é de Giselle Beiguelman, que já participou da banca do meu TCC em 2014 na mesma FAU-USP. Circularidade de doze anos.
 
 ---
 

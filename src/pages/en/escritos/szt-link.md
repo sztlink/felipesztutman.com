@@ -73,7 +73,7 @@ None of them built a system and inhabited it as continuous artistic practice. Th
 
 I'm preparing a master's project at FAU-USP about the cognitive implant as artistic practice. The investigation starts from a question: **how can an artist who builds immersive environments use generative AI not as a production tool, but as an extension of the conception process itself, and what does this reveal about authorship, materialization, and the limits between human operator and technical apparatus?**
 
-The potential advisor is Giselle Beiguelman, who was already on the panel for my undergraduate thesis in 2013 at the same FAU-USP. Circularity of thirteen years.
+The potential advisor is Giselle Beiguelman, who was already on the panel for my undergraduate thesis in 2014 at the same FAU-USP. Circularity of twelve years.
 
 ---
 
