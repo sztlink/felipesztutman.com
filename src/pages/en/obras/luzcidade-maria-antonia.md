@@ -10,7 +10,11 @@ credits:
   - { role: "Concept", name: "Felipe Sztutman" }
   - { role: "Installation", name: "Ihon Yadoya, Gian Spina, Alfonso" }
   - { role: "Exhibition", name: "fauforma:designers 20 years, FAU-USP Design program" }
+  - { role: "Exhibition organizers", name: "Giselle Beiguelman (coordinator), Aline Darc, Cristiane Aun Bertoldi, Felipe Kaizer, Leandro Reis Velloso, Tomás Barata" }
+  - { role: "Exhibition audiovisual supervision", name: "Felipe Sztutman" }
   - { role: "Photography", name: "Felipe Sztutman" }
+publications:
+  - { title: "FAUFORMA:DESIGNERS 20 ANOS", author: "Ed. Giselle Beiguelman (coord.)", pages: "p. 41", url: "/en/publicacoes/#catalogos", note: "Exhibition catalogue, ISBN 978-85-8089-196-6. The LUZCIDADE thesis is among the 66 selected works." }
 ---
 
 In 2014 I defended my undergraduate thesis [LUZCIDADE](/en/escritos/luzcidade/) at FAU-USP, on light as material, from Moholy-Nagy to Dan Flavin and from there to what I was doing with electroluminescent cable in the public space of São Paulo. Giselle Beiguelman was on the committee. In 2026 the Design program turned twenty, and the exhibition fauforma:designers selected the work. Instead of bringing the thesis as a document, I brought the light.

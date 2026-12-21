@@ -151,7 +151,7 @@ const counts = [
       {catalogos.map((p) => (
         <li class="cat">
           <a class="cover" href={p.url} target="_blank" rel="noopener">
-            <img src={p.capa} width={p.capaW} height={p.capaH} alt={`${t.cover} ${p.titulo} (PDF)${t.newTab}`} loading="lazy" decoding="async" />
+            <img src={p.capa} width={p.capaW} height={p.capaH} alt={`${t.cover} ${p.titulo}${p.url?.endsWith('.pdf') ? ' (PDF)' : ''}${t.newTab}`} loading="lazy" decoding="async" />
           </a>
           <p class="cat-meta">{p.ano} · {inst(p)}</p>
           <h3 class="cat-title"><a href={p.url} target="_blank" rel="noopener">{p.titulo}<span class="ext" aria-hidden="true"> ↗</span><span class="sr-only">{t.newTab}</span></a></h3>

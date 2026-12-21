@@ -96,6 +96,41 @@
       "papelEn": "entry Felipe Sztutman, visual arts"
     },
     {
+      "slug": "catalogo-fauforma-designers-20-anos-2026",
+      "tipo": "catalogo",
+      "titulo": "FAUFORMA:DESIGNERS 20 ANOS",
+      "autor": null,
+      "instituicao": "Curso de Design da FAU-USP",
+      "instituicaoEn": "FAU-USP Design program",
+      "ano": 2026,
+      "paginas": null,
+      "isbn": "978-85-8089-196-6",
+      "organizacao": [
+        "Giselle Beiguelman (coordenação)",
+        "Aline Darc",
+        "Cristiane Aun Bertoldi",
+        "Felipe Kaizer",
+        "Leandro Reis Velloso",
+        "Tomás Barata"
+      ],
+      "url": "https://fauforma20.fau.usp.br/tccs-2010-2026/2013-2_felipe_sztutman/",
+      "paginaOficial": "https://fauforma20.fau.usp.br/",
+      "relatedWorks": [
+        "luzcidade-maria-antonia"
+      ],
+      "color": "#2a2a3a",
+      "description": "Catálogo da exposição dos 20 anos do curso de Design da FAU-USP no Centro Universitário Maria Antonia, com 66 trabalhos de conclusão de curso, entre eles LUZCIDADE. Organização de Giselle Beiguelman (coordenação), Aline Darc, Cristiane Aun Bertoldi, Felipe Kaizer, Leandro Reis Velloso e Tomás Barata. ISBN 978-85-8089-196-6.",
+      "descriptionEn": "Catalogue of the exhibition marking 20 years of the FAU-USP Design program at Centro Universitário Maria Antonia, with 66 undergraduate theses, LUZCIDADE among them. Edited by Giselle Beiguelman (coordinator), Aline Darc, Cristiane Aun Bertoldi, Felipe Kaizer, Leandro Reis Velloso and Tomás Barata. ISBN 978-85-8089-196-6.",
+      "currentPublicPath": null,
+      "section": "catalogos",
+      "capa": "/img/publicacoes/fauforma20.webp",
+      "capaW": 480,
+      "capaH": 660,
+      "papel": "LUZCIDADE na p. 41 do catálogo impresso, orientação de Carlos Zibel Costa",
+      "papelEn": "LUZCIDADE on p. 41 of the printed catalogue, advised by Carlos Zibel Costa",
+      "source": "catálogo impresso fotografado pelo Felipe (20/12/2026) e fauforma20.fau.usp.br"
+    },
+    {
       "slug": "catalogo-player-1-2026",
       "tipo": "catalogo",
       "titulo": "Player 1: 50 Anos dos Videogames",

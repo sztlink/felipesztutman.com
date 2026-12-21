@@ -1975,6 +1975,18 @@
       "titulo": "LUZCIDADE · Maria Antônia",
       "ano": 2026,
       "status": "EM_EXPOSICAO",
+      "exposicao": {
+        "inicio": "2026-12-10",
+        "fim": "2027-04-25",
+        "periodo": {
+          "pt": "10 de dezembro de 2026 a 25 de abril de 2027",
+          "en": "10 December 2026 to 25 April 2027"
+        },
+        "local": "Centro Universitário Maria Antonia",
+        "cidade": "São Paulo",
+        "pais": "BR",
+        "contexto": "FAUFORMA:DESIGNERS 20 ANOS"
+      },
       "local": "Centro Universitário Maria Antônia (USP)",
       "cidades": [
         "São Paulo"
@@ -2055,11 +2067,19 @@
         "fotografia": [
           "Felipe Sztutman"
         ],
-        "duracao": "abertura em 10/12/2026"
+        "duracao": "10/12/2026 a 25/04/2027",
+        "organizacaoExposicao": [
+          "Giselle Beiguelman (coordenação)",
+          "Aline Darc",
+          "Cristiane Aun Bertoldi",
+          "Felipe Kaizer",
+          "Leandro Reis Velloso",
+          "Tomás Barata"
+        ],
+        "participacaoNaExposicao": "supervisão de audiovisual, no grupo de trabalho da expografia"
       },
       "todo": [
         "Título definitivo da instalação",
-        "Curadoria da exposição e data de encerramento",
         "Sobrenome do Alfonso",
         "Registro fotográfico profissional para substituir as fotos da abertura"
       ],

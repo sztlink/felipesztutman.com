@@ -9,7 +9,11 @@ credits:
   - { role: "Concepção", name: "Felipe Sztutman" }
   - { role: "Montagem", name: "Ihon Yadoya, Gian Spina, Alfonso" }
   - { role: "Exposição", name: "fauforma:designers 20 anos, curso de Design da FAU-USP" }
+  - { role: "Organização da exposição", name: "Giselle Beiguelman (coordenação), Aline Darc, Cristiane Aun Bertoldi, Felipe Kaizer, Leandro Reis Velloso, Tomás Barata" }
+  - { role: "Supervisão de audiovisual da exposição", name: "Felipe Sztutman" }
   - { role: "Fotografia", name: "Felipe Sztutman" }
+publications:
+  - { title: "FAUFORMA:DESIGNERS 20 ANOS", author: "Org. Giselle Beiguelman (coord.)", pages: "p. 41", url: "/publicacoes/#catalogos", note: "Catálogo da exposição, ISBN 978-85-8089-196-6. O TCC LUZCIDADE aparece entre os 66 trabalhos selecionados." }
 ---
 
 Em 2014 defendi na FAU-USP o TCC [LUZCIDADE](/escritos/luzcidade/), sobre a luz como matéria, de Moholy-Nagy a Dan Flavin e daí ao que eu vinha fazendo com cabo eletroluminescente no espaço público de São Paulo. A Giselle Beiguelman estava na banca. Em 2026 o curso de Design fez vinte anos e a exposição fauforma:designers selecionou o trabalho. Em vez de levar o TCC como documento, levei a luz.
