@@ -148,12 +148,12 @@
       "description": "Escultura de lâmpadas fluorescentes suspensas por cabos de aço no vão vertical do Copan, primeira exploração de luz como matéria",
       "sourceFiles": {
         "page": "src/pages/obras/occupycopan.md",
-        "galleryKey": null,
+        "galleryKey": "occupycopan",
         "mapNodeKey": "occupycopan"
       },
       "assets": {
-        "galleryAvailable": false,
-        "galleryCount": 0
+        "galleryAvailable": true,
+        "galleryCount": 7
       },
       "mapa": {
         "materiais": [
@@ -204,10 +204,14 @@
         "contexto": "Projeto Imóvel (OccupyCopan), coletiva com 28 artistas nos andares inferiores do Edifício Copan",
         "organizacao": [
           "Alessandra Terpins (concepção e curadoria)"
+        ],
+        "fotografia": [
+          "Felipe Sztutman",
+          "Frans Kemper (Vitruvius)"
         ]
       },
       "todo": [
-        "Galeria com uma foto de Frans Kemper (Vitruvius, 2011), autorização de uso a pedir; localizar as fotos próprias de Felipe.",
+        "Galeria com seis fotos de Felipe Sztutman (2011), uso das fotos com pessoas autorizado por ele em 23/12/2026, e uma de Frans Kemper (Vitruvius, 2011), mantida com crédito e sem pedido à Vitruvius (decisão de 28/10/2026).",
         "Confirmar créditos fotográficos, duração de exibição e detalhes de montagem antes de expandir a ficha técnica."
       ],
       "authorshipMode": "AUTORAL_FELIPE"

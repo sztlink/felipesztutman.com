@@ -5,9 +5,10 @@ year: "2011"
 location: "Edifício Copan, São Paulo"
 description: "Escultura de lâmpadas fluorescentes suspensas por cabos de aço no vão vertical do Copan, primeira exploração de luz como matéria"
 lead: "Escultura de lâmpadas fluorescentes suspensas por cabos de aço no vão vertical do Copan, primeiro gesto da linhagem que depois seria articulada como LUZCIDADE."
-archiveNote: "Única imagem da obra localizada até agora, publicada pela revista Vitruvius (Arquiteturismo 057.02, novembro de 2011)."
+archiveNote: "Seis fotografias de Felipe Sztutman, de 2011, e uma de Frans Kemper, publicada pela revista Vitruvius (Arquiteturismo 057.02, novembro de 2011)."
 credits:
   - { role: "Concepção", name: "Felipe Sztutman" }
+  - { role: "Fotografia", name: "Felipe Sztutman" }
   - { role: "Fotografia", name: "Frans Kemper (Vitruvius)" }
 ---
 

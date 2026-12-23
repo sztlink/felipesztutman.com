@@ -5,10 +5,11 @@ year: "2011"
 location: "Edifício Copan, São Paulo"
 description: "Sculpture of fluorescent lamps suspended by steel cables in the vertical void of the Copan building, first exploration of light as matter"
 lead: "Sculpture of fluorescent lamps suspended by steel cables in the vertical void of the Copan building, the first gesture of the lineage later articulated as LUZCIDADE."
-archiveNote: "The only image of the work located so far, published by Vitruvius magazine (Arquiteturismo 057.02, November 2011)."
+archiveNote: "Six photographs by Felipe Sztutman, from 2011, and one by Frans Kemper, published by Vitruvius magazine (Arquiteturismo 057.02, November 2011)."
 lang: en
 credits:
   - { role: "Concept", name: "Felipe Sztutman" }
+  - { role: "Photography", name: "Felipe Sztutman" }
   - { role: "Photography", name: "Frans Kemper (Vitruvius)" }
 ---
 
