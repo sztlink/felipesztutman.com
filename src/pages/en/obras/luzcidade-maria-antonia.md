@@ -8,7 +8,7 @@ lead: "Sixteen lines of light opening as a fan in the Maria Antônia hall: the L
 lang: en
 credits:
   - { role: "Concept", name: "Felipe Sztutman" }
-  - { role: "Installation", name: "Ihon Yadoya, Gian Spina, Alfonso" }
+  - { role: "Installation", name: "Ihon Yadoya, Gian Spina, 1000 Faces" }
   - { role: "Exhibition", name: "fauforma:designers 20 years, FAU-USP Design program" }
   - { role: "Exhibition organizers", name: "Giselle Beiguelman (coordinator), Aline Darc, Cristiane Aun Bertoldi, Felipe Kaizer, Leandro Reis Velloso, Tomás Barata" }
   - { role: "Exhibition audiovisual supervision", name: "Felipe Sztutman" }

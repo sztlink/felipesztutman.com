@@ -7,7 +7,7 @@ description: "Instalação site-specific de cabo eletroluminescente no hall do M
 lead: "Dezesseis linhas de luz abertas em leque no hall do Maria Antônia: a série LUZCIDADE de volta à FAU-USP doze anos depois do TCC."
 credits:
   - { role: "Concepção", name: "Felipe Sztutman" }
-  - { role: "Montagem", name: "Ihon Yadoya, Gian Spina, Alfonso" }
+  - { role: "Montagem", name: "Ihon Yadoya, Gian Spina, 1000 Faces" }
   - { role: "Exposição", name: "fauforma:designers 20 anos, curso de Design da FAU-USP" }
   - { role: "Organização da exposição", name: "Giselle Beiguelman (coordenação), Aline Darc, Cristiane Aun Bertoldi, Felipe Kaizer, Leandro Reis Velloso, Tomás Barata" }
   - { role: "Supervisão de audiovisual da exposição", name: "Felipe Sztutman" }
